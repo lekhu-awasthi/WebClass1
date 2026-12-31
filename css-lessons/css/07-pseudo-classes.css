@@ -1,0 +1,29 @@
+/* 07-pseudo-classes.css */
+
+/* LINK STATES: always in this order. Remember: LoVe HAte */
+a:link    { color: blue; }      /* not visited yet */
+a:visited { color: purple; }    /* already visited */
+a:hover   { color: red; }       /* mouse is over it */
+a:active  { color: orange; }    /* being clicked */
+
+/* FORM STATES */
+input:focus {
+    background-color: lightyellow;      /* cursor is inside */
+}
+input:checked + label {
+    color: green;                       /* box is ticked */
+    font-weight: bold;
+}
+
+/* POSITION */
+li:first-child { color: green; }
+li:last-child  { color: red; }
+
+/* Zebra table: rows 2, 4, 6 ... */
+tr:nth-child(even) {
+    background-color: lightblue;
+}
+
+/* Only for display */
+table { border-collapse: collapse; }
+th, td { border: 1px solid gray; padding: 6px 20px; }

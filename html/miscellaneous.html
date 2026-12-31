@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn HTML5 semantic elements and basic web accessibility techniques.">
+    <meta name="author" content="Lekh Raj Awasthi">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#005fcc">
+    <title>HTML5 Semantic Elements and Accessibility</title>
+    <style>
+        /* body {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header,
+        nav,
+        main,
+        section,
+        article,
+        aside,
+        footer {
+            display: block;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            padding: 0;
+            list-style: none;
+        }
+
+        nav a,
+        button,
+        input,
+        textarea {
+            font-size: 1rem;
+        }
+
+        :focus {
+            outline: 3px solid #005fcc;
+            outline-offset: 3px;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+
+        .highlight {
+            background-color: #eef6ff;
+            padding: 16px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            margin-top: 4px;
+            padding: 8px;
+        }
+
+        button {
+            margin-top: 12px;
+            padding: 8px 16px;
+        }
+
+        #page-footer {
+            margin-top: 24px;
+            border-top: 1px solid #777;
+        }
+
+        @media (max-width: 600px) {
+            .layout,
+            nav ul {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+        } */
+    </style>
+</head>
+<body>
+    <header id="page-header">
+        <h1>HTML5 Semantic Structure</h1>
+        <p>A demonstration of semantic elements, classes, IDs, and accessibility basics.</p>
+    </header>
+
+    <nav aria-label="Primary navigation">
+        <ul>
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#page-footer">Footer</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section id="articles" class="highlight" aria-labelledby="articles-heading">
+            <h2 id="articles-heading">Latest Articles</h2>
+
+            <div class="layout">
+                <article>
+                    <h3>Why Semantic HTML Matters</h3>
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                        alt="Laptop computer displaying code"
+                        width="500"
+                        height="300"
+                    >
+                    <p>
+                        Semantic elements give webpages meaningful structure and help
+                        browsers, search engines, and assistive technologies understand
+                        the content.
+                    </p>
+                </article>
+
+                <aside aria-label="Additional information">
+                    <h3>Accessibility Tip</h3>
+                    <p>
+                        Every image should have meaningful alternative text unless it
+                        is decorative. Form controls should have visible labels, and
+                        every interactive element should be usable with a keyboard.
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <section id="feedback" aria-labelledby="feedback-heading">
+            <h2 id="feedback-heading">Send Feedback</h2>
+            <form action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="page-footer">
+        <p>&copy; 2026 HTML5 Learning Page</p>
+    </div>
+</body>
+</html>

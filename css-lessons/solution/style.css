@@ -1,0 +1,51 @@
+/* SOLUTION (teacher copy) */
+
+/* 1. Universal: use Arial for every element */
+* { font-family: Arial, sans-serif; }
+
+/* 2. Type: make h1 darkblue and centred */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* 3. Group: make h2 and th green (one rule) */
+h2, th { color: green; }
+
+/* 4. Class: .offer has red text */
+.offer { color: red; }
+
+/* 5. Id: #books has a lightyellow background */
+#books { background-color: lightyellow; }
+
+/* 6. Descendant: every p inside main has font-size 18px */
+main p { font-size: 18px; }
+
+/* 7. Child: only p DIRECTLY inside main is bold
+   (the article paragraph must stay normal) */
+main > p { font-weight: bold; }
+
+/* 8. Adjacent sibling: the p just after h2 is blue */
+h2 + p { color: blue; }
+
+/* 9. Attribute: links starting with https are orange */
+a[href^="https"] { color: orange; }
+
+/* 10. Pseudo-class: any link becomes red on hover */
+a:hover { color: red; }
+
+/* 11. Pseudo-class: even table rows are lightgray */
+tr:nth-child(even) { background-color: lightgray; }
+
+/* 12. Pseudo-element: add "Rs. " before every .price */
+.price::before { content: "Rs. "; }
+
+/* 13. Attribute: a required input has a 2px solid red border */
+input[required] { border: 2px solid red; }
+
+/* 14. Background: put ../images/dot.png on body,
+    repeated only from left to right */
+body {
+    background-image: url("../images/dot.png");
+    background-repeat: repeat-x;
+}

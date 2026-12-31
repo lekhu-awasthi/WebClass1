@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- ITM 202 Web Programming I | Unit 3 CSS | Prepared by Lekh Raj Awasthi -->
+<!-- Demo 3: which properties pass from parent to child? -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3. Inheritance</title>
+    <link rel="stylesheet" href="css/03-inheritance.css">
+</head>
+<body>
+
+    <h1>Inheritance: Parent to Child</h1>
+
+    <!-- CSS is written ONLY for .parent -->
+    <div class="parent">
+        I am the parent div.
+        <p>I am a child p. I got the colour and font, but NOT the border.</p>
+        <p class="force">I am a child p with border: inherit. Now I also have the border.</p>
+        <p>I have <a href="#">a link</a> and <a href="#" class="same">a link with color: inherit</a>.</p>
+    </div>
+
+    <p>Outside the parent div, I am a p with no special CSS.</p>
+
+</body>
+</html>

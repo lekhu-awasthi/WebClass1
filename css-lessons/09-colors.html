@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- ITM 202 Web Programming I | Unit 3 CSS | Prepared by Lekh Raj Awasthi -->
+<!-- Demo 9: one red, written in five ways -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9. Color Values</title>
+    <link rel="stylesheet" href="css/09-colors.css">
+</head>
+<body>
+
+    <h1>Color Values</h1>
+
+    <h2>The same red, five ways</h2>
+    <p class="box name">color name: red</p>
+    <p class="box hex">hex: #ff0000</p>
+    <p class="box short">short hex: #f00</p>
+    <p class="box rgb">rgb(255, 0, 0)</p>
+    <p class="box hsl">hsl(0, 100%, 50%)</p>
+
+    <h2>Transparent colors (alpha: 0 = invisible, 1 = solid)</h2>
+    <div class="stripes">
+        <p class="box a1">rgba(255, 0, 0, 1)</p>
+        <p class="box a5">rgba(255, 0, 0, 0.5)</p>
+        <p class="box a2">rgba(255, 0, 0, 0.2)</p>
+    </div>
+
+    <h2>rgba compared with opacity</h2>
+    <div class="stripes">
+        <p class="box with-rgba">rgba: only the background is see-through</p>
+        <p class="box with-opacity">opacity: the text is see-through too</p>
+    </div>
+
+</body>
+</html>

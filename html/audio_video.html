@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio, Video and Iframe Elements</title>
+</head>
+<body>
+    <h1>HTML Audio, Video and Iframe</h1>
+
+    <!-- <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Trulli" width="500" height="333"> -->
+
+    <h2>Audio Element</h2>
+    <p>The <b>controls</b> attribute displays the play, pause and volume controls.</p>
+    <audio controls>
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>Video Element</h2>
+    <p>The <b>controls</b>, <b>width</b>, <b>height</b> and <b>poster</b> attributes control the video player.</p>
+    <video controls width="640" height="360" poster="">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+
+    <h2>Iframe Element</h2>
+    <p>The <b>src</b> attribute contains the page URL and <b>title</b> describes the frame.</p>
+    <iframe
+        src="https://www.example.com/"
+        title="Example website"
+        width="640"
+        height="360"
+        loading="lazy">
+    </iframe>
+</body>
+</html>

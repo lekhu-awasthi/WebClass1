@@ -1,0 +1,26 @@
+/* 06-attribute-selectors.css */
+
+/* [attr] : has the attribute */
+[required] {
+    border: 2px solid red;
+}
+
+/* [attr="value"] : value is exactly this */
+input[type="password"] {
+    background-color: lightyellow;
+}
+
+/* [attr^="value"] : value STARTS with this */
+a[href^="https"] {
+    color: green;
+}
+
+/* [attr$="value"] : value ENDS with this */
+a[href$=".pdf"] {
+    color: red;
+}
+
+/* [attr*="value"] : value CONTAINS this */
+a[href*="result"] {
+    background-color: yellow;
+}

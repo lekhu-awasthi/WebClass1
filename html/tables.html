@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Tables</title>
+</head>
+<body>
+
+    <!-- Table A: simple table -->
+    <h2>Student Marks</h2>
+    <table border = 1>
+
+        <caption>Student Result Sheet</caption>
+
+        <thead>
+            <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ram</td>
+                <td>HTML</td>
+                <td>85</td>
+            </tr>
+
+            <tr rowspan ="2">
+                <td>2</td>
+                <td>Sita</td>
+                <td>CSS</td>
+                <td>90</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Hari</td>
+                <td>JavaScript</td>
+                <td>80</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th rowspan="2">Total Marks</th>
+                <th></th>
+                <th>255</th>
+            </tr>
+        </tfoot>
+
+    </table>
+
+
+
+
+    <!-- Table B: rowspan + colspan + tfoot -->
+    <h2>Table B: Mark sheet</h2>
+    <table border="1">
+        <caption>Web Programming Marks</caption>
+        <thead>
+            <tr>
+                <th rowspan="2">Name</th>
+                <th colspan="2">Marks</th>
+            </tr>
+            <tr>
+                <!-- no cell for Name: covered by rowspan -->
+                <th>Theory</th>
+                <th>Practical</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hari</td>
+                <td>60</td>
+                <td>35</td>
+            </tr>
+            <tr>
+                <td>Gita</td>
+                <td>72</td>
+                <td>40</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>Total</th>
+                <td>132</td>
+                <td>75</td>
+            </tr>
+        </tfoot>
+    </table>
+
+
+    <br><br>
+
+
+
+</body>
+</html>
+
+
+

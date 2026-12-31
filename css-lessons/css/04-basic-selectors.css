@@ -1,0 +1,30 @@
+/* 04-basic-selectors.css */
+
+/* 1. UNIVERSAL selector: every element */
+* {
+    font-family: Arial, sans-serif, ;
+}
+
+/* 2. TYPE (element) selector: every p */
+p {
+    color: #b12e2e;
+}
+
+/* 3. CLASS selector: starts with a dot, can be reused */
+.important {
+    color: red;
+}
+
+.big {
+    font-size: 24px;
+}
+
+/* 4. ID selector: starts with #, only one element per page */
+#today {
+    background-color: yellow;
+}
+
+/* 5. GROUP selector: comma means "and also" */
+h1, h2 {
+    color: darkblue;
+}

@@ -1,0 +1,19 @@
+/* 03-inheritance.css */
+
+.parent {
+    color: darkgreen;               /* inherited by children */
+    font-family: Georgia, serif;    /* inherited by children */
+    border: 3px solid orange;       /* NOT inherited */
+    padding: 20px;                  /* NOT inherited */
+}
+
+/* "inherit" forces a child to take the parent's value */
+.force {
+    border: inherit;
+}
+
+/* Links have their own browser colour (blue),
+   so they do not take the parent's colour by themselves */
+.same {
+    color: inherit;
+}

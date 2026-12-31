@@ -1,0 +1,11 @@
+/* index.css */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+h1 { color: darkblue; }
+h2 { font-size: 18px; }
+li { margin-bottom: 8px; }
+footer { margin-top: 40px; color: #666666; }

@@ -1,0 +1,45 @@
+/* PRACTICE: write one CSS rule under each comment.
+   Save and check the page after every rule. */
+
+/* 1. Universal: use Arial for every element */
+
+
+/* 2. Type: make h1 darkblue and centred */
+
+
+/* 3. Group: make h2 and th green (one rule) */
+
+
+/* 4. Class: .offer has red text */
+
+
+/* 5. Id: #books has a lightyellow background */
+
+
+/* 6. Descendant: every p inside main has font-size 18px */
+
+
+/* 7. Child: only p DIRECTLY inside main is bold
+   (the article paragraph must stay normal) */
+
+
+/* 8. Adjacent sibling: the p just after h2 is blue */
+
+
+/* 9. Attribute: links starting with https are orange */
+
+
+/* 10. Pseudo-class: any link becomes red on hover */
+
+
+/* 11. Pseudo-class: even table rows are lightgray */
+
+
+/* 12. Pseudo-element: add "Rs. " before every .price */
+
+
+/* 13. Attribute: a required input has a 2px solid red border */
+
+
+/* 14. Background: put ../images/dot.png on body,
+    repeated only from left to right */

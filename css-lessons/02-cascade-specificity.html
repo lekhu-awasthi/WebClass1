@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- ITM 202 Web Programming I | Unit 3 CSS | Prepared by Lekh Raj Awasthi -->
+<!-- Demo 2: ask "which colour?" BEFORE opening the page -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. Cascade and Specificity</title>
+    <!-- <link rel="stylesheet" href="css/02-cascade-specificity.css"> -->
+
+    <style>
+        /* Test 1: equal score, so the LAST rule wins -> green */
+        .test1 { color: red; }
+        .test1 { color: green; }
+
+        /* Test 2: class (0,1,0) beats type (0,0,1) -> green
+        The type rule is written last, but it still loses. */
+        .test2 { color: green; }
+        p      { color: red; }
+
+        /* Test 3: id (1,0,0) beats class (0,1,0) -> blue */
+        #three { color: blue; }
+        .test3 { color: red; }
+
+        /* Test 4: inline style beats id -> purple */
+        #four { color: red; }
+
+        /* Test 5: !important beats inline -> orange */
+        .test5 { color: orange !important; }
+
+        /* Test 6: (0,1,0) beats (0,0,3) -> green
+        One class beats any number of type selectors. */
+        .test6     { color: green; }
+        div p span { color: red; }
+
+        /* Only for display */
+        p  { font-size: 24px; font-weight: bold; }
+        h2 { font-size: 16px; }
+    </style>
+</head>
+<body>
+
+    <h1>Which Colour Wins?</h1>
+
+    <h2>Test 1: same selector, two rules</h2>
+    <p class="test1">Test 1</p>
+
+    <h2>Test 2: type against class</h2>
+    <p class="test2">Test 2</p>
+
+    <h2>Test 3: class against id</h2>
+    <p class="test3" id="three">Test 3</p>
+
+    <h2>Test 4: id against inline</h2>
+    <p id="four" style="color: purple;">Test 4</p>
+
+    <h2>Test 5: inline against !important</h2>
+    <p class="test5" style="color: purple;">Test 5</p>
+
+    <h2>Test 6: one class against three types</h2>
+    <div>
+        <p><span class="test6">Test 6</span></p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- ITM 202 Web Programming I | Unit 3 CSS | Prepared by Lekh Raj Awasthi -->
+<!-- Demo 5: descendant, child, adjacent sibling, general sibling -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5. Combinators</title>
+    <link rel="stylesheet" href="css/05-combinators.css">
+</head>
+<body>
+
+    <h1>Family Selectors</h1>
+
+    <h2>A. Descendant: .a p (all p inside, any level)</h2>
+    <div class="a">
+        <p>p 1: child</p>
+        <section>
+            <p>p 2: grandchild</p>
+        </section>
+        <p>p 3: child</p>
+    </div>
+
+    <h2>B. Child: .b &gt; p (direct children only)</h2>
+    <div class="b">
+        <p>p 1: child</p>
+        <section>
+            <p>p 2: grandchild</p>
+        </section>
+        <p>p 3: child</p>
+    </div>
+
+    <h2>C. Adjacent sibling: .c h3 + p (only the p just after h3)</h2>
+    <div class="c">
+        <p>p 0: before h3</p>
+        <h3>h3 heading</h3>
+        <p>p 1: just after h3</p>
+        <p>p 2: after h3</p>
+    </div>
+
+    <h2>D. General sibling: .d h3 ~ p (every p after h3)</h2>
+    <div class="d">
+        <p>p 0: before h3</p>
+        <h3>h3 heading</h3>
+        <p>p 1: after h3</p>
+        <p>p 2: after h3</p>
+    </div>
+
+</body>
+</html>

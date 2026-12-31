@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- ITM 202 Web Programming I | Unit 3 CSS | Prepared by Lekh Raj Awasthi -->
+<!-- Demo 1: inline, internal and external CSS -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1. Three ways to add CSS</title>
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="css/01-external.css">
+
+    <!-- INTERNAL CSS -->
+    <style>
+        .internal {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Three Ways to Add CSS</h1>
+
+    <!-- 1. INLINE: style attribute, only this one element -->
+    <p style="color: red;">I am red. My CSS is INLINE (style attribute).</p>
+
+    <!-- 2. INTERNAL: rule is in the style element in head, only this page -->
+    <p class="internal">I am green. My CSS is INTERNAL (style element in head).</p>
+
+    <!-- 3. EXTERNAL: rule is in css/01-external.css, any page can link it -->
+    <p class="external">I am blue. My CSS is EXTERNAL (separate .css file).</p>
+
+</body>
+</html>

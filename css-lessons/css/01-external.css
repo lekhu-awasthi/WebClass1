@@ -1,0 +1,13 @@
+/* 01-external.css : EXTERNAL CSS
+   This is a CSS comment. The browser ignores it.
+   It can be one line or many lines. */
+
+/* selector { property: value; } */
+h1 {
+    color: darkblue;        /* text colour */
+    text-align: center;     /* position of the text */
+}
+
+.external {
+    color: blue;
+}

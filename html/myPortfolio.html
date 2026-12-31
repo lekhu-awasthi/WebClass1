@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lekh Raj Awasthi | BITM Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">Lekh Raj Awasthi</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" aria-label="Toggle Dark Mode">🌙</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="badge">BITM Student</p>
+        <h1>Hi, I'm <span>Lekh Raj Awasthi</span></h1>
+        <p class="subtitle">
+          Bachelor of Information Technology Management (BITM) student passionate about bridging business strategy and modern software development.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am currently pursuing a degree in <strong>Bachelor of Information Technology Management (BITM)</strong>. My academic focus combines core computing principles—such as web development, database management, and software engineering—with organizational management and IT project planning.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Technical</h3>
+          <ul>
+            <li>HTML5, CSS3 & JavaScript</li>
+            <li>Database Design & SQL</li>
+            <li>Object-Oriented Programming</li>
+            <li>Git & Version Control</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Management & Analytics</h3>
+          <ul>
+            <li>IT Project Management</li>
+            <li>Systems Analysis & Design</li>
+            <li>Business Process Modeling</li>
+            <li>Data Visualization & Reporting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>Academic & Personal Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Student Management System</h3>
+          <p>A web-based application for managing student enrollment, attendance, and grade records with role-based access.</p>
+          <span class="tech-tag">HTML • CSS • JS • SQL</span>
+        </article>
+        <article class="project-card">
+          <h3>E-Commerce Inventory Tracker</h3>
+          <p>A dashboard designed to monitor stock levels, generate sales summaries, and streamline order workflows.</p>
+          <span class="tech-tag">JavaScript • REST API • Analytics</span>
+        </article>
+        <article class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive, accessible single-page portfolio built from scratch with vanilla web technologies.</p>
+          <span class="tech-tag">HTML5 • CSS3 • Vanilla JS</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Get In Touch</h2>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Lekh Raj Awasthi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

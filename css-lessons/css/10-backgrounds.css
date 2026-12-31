@@ -1,0 +1,47 @@
+/* 10-backgrounds.css
+   The path starts from THIS css file, so ../ goes up one folder. */
+
+.one {
+    background-color: lightyellow;
+}
+
+.two {
+    background-image: url("../images/dot.png");
+}
+
+.three {
+    background-image: url("../images/dot.png");
+    background-repeat: repeat-x;
+}
+
+.four {
+    background-image: url("../images/dot.png");
+    background-repeat: repeat-y;
+}
+
+.five {
+    background-color: lightyellow;
+    background-image: url("../images/dot.png");
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+/* SHORTHAND: color image repeat attachment position */
+.six {
+    background: lightyellow url("../images/dot.png") no-repeat scroll center;
+}
+
+.fixed {
+    background-image: url("../images/hills.jpg");
+    background-attachment: fixed;
+}
+
+.scroll {
+    background-image: url("../images/hills.jpg");
+    background-attachment: scroll;      /* the default */
+}
+
+/* Only for display */
+.box { height: 130px; border: 1px solid gray; margin-bottom: 15px; font-weight: bold; }
+.fixed, .scroll { background-size: cover; height: 300px; font-size: 24px; font-weight: bold; }
+.space { height: 500px; }

@@ -1,0 +1,28 @@
+/* 05-combinators.css : selected paragraphs become yellow */
+
+/* A. DESCENDANT (space): p at any level inside .a */
+.a p {
+    background-color: yellow;
+}
+
+/* B. CHILD (>): only p directly inside .b */
+.b > p {
+    background-color: yellow;
+}
+
+/* C. ADJACENT SIBLING (+): the one p immediately after h3 */
+.c h3 + p {
+    background-color: yellow;
+}
+
+/* D. GENERAL SIBLING (~): every p after h3, same parent */
+.d h3 ~ p {
+    background-color: yellow;
+}
+
+div, section {
+    border: 2px solid gray;
+    padding: 8px;
+    margin: 8px;
+}
+h2 { font-size: 18px; }

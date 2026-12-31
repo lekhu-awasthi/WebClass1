@@ -1,0 +1,31 @@
+/* 08-pseudo-elements.css */
+
+/* First letter of the paragraph */
+.story::first-letter {
+    font-size: 48px;
+    color: red;
+}
+
+/* First line of the paragraph */
+.story::first-line {
+    color: blue;
+}
+
+/* Add content BEFORE the text. "content" is compulsory. */
+.price::before {
+    content: "Rs. ";
+    color: green;
+}
+
+/* Add content AFTER the text */
+.new::after {
+    content: " NEW!";
+    color: red;
+    font-weight: bold;
+}
+
+/* Text selected with the mouse */
+::selection {
+    background-color: yellow;
+    color: black;
+}
